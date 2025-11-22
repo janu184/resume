@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="row">
+        <div class="col-md-12">
+            <h1>Resume Generator</h1>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12">
+            <h4>Please fill out the details</h4>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-7">
+            <form method="post">
+                {% csrf_token %}
+                <label>Name</label>
+                <input type="text" class="form-control" name="name">
+                <label>Email</label>
+                <input type="text" class="form-control" name="email">
+                <label>phone</label>
+                <input type="text" class="form-control" name="phone">
+                <label>About</label>
+                <input type="text" class="form-control" name="about">
+                <label>Degree</label>
+                <input type="text" class="form-control" name="degree">
+                <label>University</label>
+                <input type="text" class="form-control" name="university">
+                <label>School</label>
+                <input type="text" class="form-control" name="school">
+                <label>previous work</label>
+                <input type="text" class="form-control" name="previous_work">
+                <label>skills</label>
+                <input type="text" class="form-control" name="skills">
+                <button class="btn btn-primary mt-2">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
